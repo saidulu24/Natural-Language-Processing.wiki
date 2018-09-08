@@ -4,27 +4,27 @@ Natural language processing (NLP) comprises a set of techniques that can be used
 
 WHAT YOU NEED                                  ===>>>                   WHERE TO LOOK
 ======================================================================================================================
-Grouping similar words for search                                        Stemming, Splitting Words, Parsing Documents
+Grouping similar words for search      ----->                            Stemming, Splitting Words, Parsing Documents
 
-Finding words with the same meaning for search                           Latent Semantic Analysis
+Finding words with the same meaning for search   ----->                  Latent Semantic Analysis
 
-Generating realistic names                                               Splitting Words
+Generating realistic names        ----->                                 Splitting Words
 
-Understanding how much time does it take to read a text                  Reading Time
+Understanding how much time does it take to read a text ----->           Reading Time
 
-Understanding how difficult to read is a text                            Readability of a Text
+Understanding how difficult to read is a text  ----->                    Readability of a Text
 
-Identifying the language of a text                                       Identifying a Language
+Identifying the language of a text        ----->                         Identifying a Language
 
-Generating a summary of a text                                            SumBasic (word-based), Graph-Based Methods: TextRank (relationship-based), Latent Semantic Analysis (semantic-based)
+Generating a summary of a text       ----->                              SumBasic (word-based), Graph-Based Methods: TextRank (relationship-based), Latent Semantic Analysis (semantic-based)
 
-Finding similar documents                                                 Latent Semantic Analysis
+Finding similar documents            ----->                               Latent Semantic Analysis
 
-Identifying entities (i.e. cities, people) in a text                      Parsing Documents
+Identifying entities (i.e. cities, people) in a text ---->                Parsing Documents
 
-Understanding the attitude expressed in a text                            Parsing Documents
+Understanding the attitude expressed in a text ----->                     Parsing Documents
 
-Translating a text                                                        Parsing Documents
+Translating a text    ----->                                              Parsing Documents
 
 We are going to talk about parsing in the general sense of analyzing a document and extracting its meaning. So, we are going to talk about the actual parsing of natural languages, but we will spend most of the time on other techniques. When it comes to understanding programming languages, parsing is the way to go. However, you can pick specific alternatives for natural languages. In other words, we are mostly going to talk about what you would use instead of parsing to accomplish your goals.
 
